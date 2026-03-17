@@ -153,7 +153,7 @@ Utilizzalo **solo in ambienti autorizzati** e per scopi legittimi (lab, audit, r
 
 ## 👨‍💻 Autore
 
-Progetto personalizzato **NethWatcher** – versione custom per monitoraggio e pentesting.
+Progetto personalizzato **NethWatcher** – versione custom per monitoraggio e pentesting realizzato da: SqueezeMangroove
 
 ---
 
@@ -172,5 +172,7 @@ Questo progetto è una base solida per:
 * Tool personalizzati di pentesting
 
 Può essere facilmente esteso per adattarsi a diversi scenari operativi.
+Qualisasi utilizzo illecito o non autorizzato è espressamente ripudiato dal creatore del codice.
+Il come e il dove utilizzare il codice è a discrezione dell'utente finale che lo usa, non del proprio creatore.
 
 ---
